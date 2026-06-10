@@ -1,0 +1,294 @@
+ <!DOCTYPE html>
+ <html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, inicial-scale=1.0">
+        <title>ELITETE EJECUTIVOS Y TAXIS</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+        <style>
+           
+           *{
+                margin:0;
+                padding:0;
+                box-sizing:border-box;
+                font-family: 'Poppins',sans-serif;
+            
+            }
+            body{
+                background:linear-gradient(135deg,#fff6f9,#ffd9e6,#f8c8dc,#ffe7ef);
+                overflow-x:hidden;
+            }
+            body::before{
+                content:"";
+                position:fixed;
+                width:100%;
+                height:100%;
+                background:radial-gradient(circle,#ffffff80 1px, transparent 1px);
+                background-size:30px 30px;
+                animation:move 15s linear infinite;
+                z-index:-1;
+            }
+            @keyframes move{
+                from{transform:translateY(0);}
+                to{transform:translateY(-50px);}
+            }
+            .hero{
+                text-align:center;
+                padding:80px 20px;
+            }
+            .hero h1{
+                font-size:5rem;
+                color:#b76e79;
+                text-shadow:0 0 10px #fff,0 0 20px #ffd700;
+            }
+            .hero h2{
+                letter-spacing:5px;
+                color:#7a4b53;
+            }
+            .hero p{
+                margin-top:20px;
+                font-size:1.2rem;
+            }
+            .container{
+                max-width:1200px;
+                margin:auto;
+                padding:20px
+            }
+            .glass{
+                background:rgba(255,255,255,.35);
+                backdrop-filter: blur(15px);border:1px solid rgba(255,255,255,.4);
+                border-radius:25px;
+                padding:40px;
+                box-shadow:0 10px 40px rgba(0,0,0,.15);
+                animation:fadeUp 1.2s ease;
+            }
+            @keyframes fadeUp{
+                from{
+                    opacity:0;
+                    transform:translateY(50px);
+                }
+                to{
+                    opacity:1;
+                    transform:translateY(0);
+                }
+            }
+            .text{
+                font-size:1.1rem;
+                line-height:1.8;
+                text-align:center;
+            }
+            .servicios{
+                display:grid;
+                grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+                gap:25px;
+                margin-top:40px;
+            }
+            .card{
+                background:white;
+                border-radius:20px;
+                padding:30px;
+                transition: .4s;
+                box-shadow:0 10px 20px rgba(0,0,0,.08);
+            }
+            .card:hover{
+                transform:translateY(-10px);
+                box-shadow:0 20px 40px rgba(183,110,121,.3);
+            }
+            .card h3{
+                color:#b76e79;
+                margin-bottom:15px;
+            }
+            .card ul{
+                list-style:none;
+            }
+            .card li{
+             padding:8px 0;
+            }
+            .info{
+                margin-top:50px;
+                text-align:center;
+                font-size:1.1rem;
+                line-height:2;
+            }
+            .contacto{
+                text-align:center;
+                margin-top:50px;
+            }
+            .btn{
+                display:inline-block;
+                padding:15px 30px;
+                margin:10px;
+                border-radius:50px;
+                text-decoration:none;
+                color:white;
+                font-weight:bold;
+                background:linear-gradient(45deg,#b76e79,#d98aa5);
+                transition:.4s;
+            }
+            .btn:hover{
+                transform:scale(1.08);
+                box-shadow:0 0 20px #d98aa5;
+             }
+             footer{
+                margin-top:60px;
+                padding:30px;
+                text-align:center;
+                color:#7a4b53;
+             }
+             .whatsapp{
+                position:fixed;
+                right:20px;
+                bottom:20px;
+                width:70px;
+                height:70px;
+                background: #25D366;
+                border-radius:50%;
+                display:flex;
+                justify-content:center;
+                align-items:center;
+font-size:35px;
+color:white;
+text-decoration:none;
+box-shadow:0 0 20px rgba(0,0,0,.3);
+animation:pulse 2s infinite;
+z-index:999;
+}
+
+@keyframes pulse{
+0%{
+transform:scale(1);
+}
+50%{
+transform:scale(1.1);
+}
+100%{
+transform:scale(1);
+}
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:3rem;
+}
+
+.hero h2{
+font-size:1rem;
+}
+
+.glass{
+padding:25px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<section class="hero">
+
+<h1>ELITE</h1>
+
+<h2>EJECUTIVOS & TAXIS</h2>
+
+<p>
+Transporte exclusivo, seguro y confiable para mujeres.
+</p>
+
+</section>
+
+<div class="container">
+
+<div class="glass">
+
+<div class="text">
+
+En <strong>Elite Ejecutivos y Taxis</strong> ofrecemos servicios de transporte
+ejecutivo con unidades modernas disponibles las 24 horas del día.
+
+</div>
+
+<div class="servicios">
+
+<div class="card">
+<h3>🚖 Transporte</h3>
+<ul>
+<li>Transporte Escolar</li>
+<li>Transporte Local</li>
+<li>Transporte Foráneo</li>
+<li>Aeropuertos</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>📦 Servicios Especiales</h3>
+<ul>
+<li>Paquetería</li>
+<li>Mensajería</li>
+<li>Viajes Ejecutivos</li>
+<li>Servicio Privado</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>⭐ Beneficios</h3>
+<ul>
+<li>WiFi</li>
+<li>Aire acondicionado</li>
+<li>Seguridad</li>
+<li>Discreción</li>
+</ul>
+</div>
+
+</div>
+
+<div class="info">
+
+<strong>50 unidades</strong> disponibles<br>
+
+<strong>24 horas al día</strong><br>
+
+<strong>365 días al año</strong>
+
+</div>
+
+<div class="contacto">
+
+<a href="https://wa.me/524621931006" class="btn">
+Jesús Soto
+</a>
+
+<a href="https://wa.me/524625950770" class="btn">
+Ericka Lugo
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+<h2>ELITE EJECUTIVOS Y TAXIS</h2>
+
+<p>
+Seguridad • Confianza • Comodidad
+</p>
+
+</footer>
+
+<a href="https://wa.me/524621931006"
+class="whatsapp">
+
+<i class="fab fa-whatsapp"></i>
+
+</a>
+
+</body>
+</html>
+
